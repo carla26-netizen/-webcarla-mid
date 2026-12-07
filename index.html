@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>Resume</title>
+<link type="text/css" rel="stylesheet" href="css/blue.css" />
+<link type="text/css" rel="stylesheet" href="css/print.css" media="print"/>
+<!--[if IE 7]>
+<link href="css/ie7.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<!--[if IE 6]>
+<link href="css/ie6.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+<script type="text/javascript" src="js/jquery-1.4.2.min.js"></script>
+<script type="text/javascript" src="js/jquery.tipsy.js"></script>
+<script type="text/javascript" src="js/cufon.yui.js"></script>
+<script type="text/javascript" src="js/scrollTo.js"></script>
+<script type="text/javascript" src="js/myriad.js"></script>
+<script type="text/javascript" src="js/jquery.colorbox.js"></script>
+<script type="text/javascript" src="js/custom.js"></script>
+<script type="text/javascript">
+		Cufon.replace('h1,h2');
+</script>
+
+<!-- Tambahan CSS Gradasi Feminin (Tanpa Mengubah Struktur Layout) -->
+<style type="text/css">
+  /* Gradasi Latar Belakang Utama: Soft Pink ke Lavender & Peach */
+  body {
+    background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 35%, #f6d5f7 70%, #fbe9d7 100%) !important;
+    background-attachment: fixed !important;
+    color: #5c3a4d !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  /* Menghilangkan gambar background bawaan template agar gradasi terlihat mulus */
+  .wrapper-top, .wrapper-mid, .wrapper-bottom,
+  .paper-top, .paper-bottom {
+    background-image: none !important;
+    background-color: transparent !important;
+  }
+
+  /* Kartu Kertas Utama dengan Gradasi Putih ke Blush Pink Lembut */
+  #paper-mid {
+    background: linear-gradient(180deg, #ffffff 0%, #fff5f8 50%, #fceef5 100%) !important;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(219, 112, 147, 0.25) !important;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    padding: 35px !important;
+  }
+
+  /* Garis pemisah antar bagian dengan warna rose pink lembut */
+  .entry {
+    border-bottom: 1px dashed #f3b8cb !important;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+  .entry:last-child {
+    border-bottom: none !important;
+  }
+
+  /* Foto Profil dengan Ukuran Proporsional & Bingkai Gradasi Rose Gold */
+  img.portrait {
+    width: 115px !important;
+    height: 115px !important;
+    object-fit: cover !important;
+    border: 4px solid transparent !important;
+    background: linear-gradient(45deg, #ff758c, #ff7eb3, #c471ed) border-box !important;
+    border-radius: 16px !important;
+    box-shadow: 0 8px 20px rgba(255, 117, 140, 0.3);
+  }
+
+  /* Nama Utama dengan Efek Teks Gradasi */
+  h1.name {
+    background: linear-gradient(90deg, #d63384, #8e44ad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+  }
+
+  /* Subjudul Jabatan/Gelar */
+  h1.name span {
+    background: none;
+    -webkit-text-fill-color: #c2598b !important;
+    color: #c2598b !important;
+    letter-spacing: 1.5px;
+  }
+
+  /* Judul Setiap Bagian (OBJECTIVE, EDUCATION, dll) */
+  h2 {
+    background: linear-gradient(90deg, #ff758c 0%, #ff7eb3 100%);
+    color: #ffffff !important;
+    padding: 6px 16px !important;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(255, 117, 140, 0.25);
+    text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  }
+
+  /* Sub-heading Tahun & Kategori */
+  .content h3 {
+    color: #b83b77 !important;
+    font-weight: 600;
+  }
+
+  /* Styling Tautan */
+  a {
+    color: #d63384 !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  a:hover {
+    color: #8e44ad !important;
+    text-decoration: underline;
+  }
+
+  /* Daftar Skills dibuat seperti badge gradasi manis */
+  ul.skills li {
+    background: linear-gradient(135deg, #ffe3ec 0%, #f3d9fa 100%) !important;
+    color: #7a2e55 !important;
+    border: 1px solid #f8bbd0;
+    border-radius: 20px;
+    padding: 4px 14px !important;
+    margin: 4px !important;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 2px 5px rgba(214, 51, 132, 0.1);
+  }
+
+  /* Bingkai Galeri Works */
+  ul.works li a img {
+    border: 3px solid #ffc2d1 !important;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  ul.works li a img:hover {
+    transform: scale(1.05);
+    border-color: #ff758c !important;
+    box-shadow: 0 6px 15px rgba(255, 117, 140, 0.35);
+  }
+
+  /* Tombol Go to Top */
+  #message a#top-link {
+    background: linear-gradient(45deg, #ff758c, #c471ed) !important;
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(196, 113, 237, 0.4);
+  }
+</style>
+</head>
+<body>
+<!-- Begin Wrapper -->
+<div id="wrapper">
+  <div class="wrapper-top"></div>
+  <div class="wrapper-mid">
+    <!-- Begin Paper -->
+    <div id="paper">
+      <div class="paper-top"></div>
+      <div id="paper-mid">
+        <div class="entry">
+          <!-- Begin Image -->
+          <img class="portrait" src="fotoprofil.jpeg" alt="carlacomel" />
+          <!-- End Image -->
+          <!-- Begin Personal Information -->
+          <div class="self">
+            <h1 class="name">CARLA ASTRIANIA <br />
+              <span>MAHASISWA</span></h1>
+            <ul>
+              <li class="ad">Jeneponto, south sulawesi</li>
+              <li class="mail">carla@kharisma.ac.id</li>
+              <li class="tel">+628577889900</li>
+              <li class="web">www.carla.com</li>
+            </ul>
+          </div>
+          <!-- End Personal Information -->
+          <!-- Begin Social -->
+
+          <!-- End Social -->
+        </div>
+        <!-- Begin 1st Row -->
+        <div class="entry">
+          <h2>OBJECTIVE</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin dignissim viverra nibh sed varius. Proin bibendum nunc in sem ultrices posuere. Aliquam ut aliquam lacus.</p>
+        </div>
+        <!-- End 1st Row -->
+        <!-- Begin 2nd Row -->
+        <div class="entry">
+          <h2>EDUCATION</h2>
+          <div class="content">
+            <h3>Sep 2022 - Feb 2025</h3>
+            <p>MA,Baburrahman jombe <br />
+              <em>IPS</em></p>
+          </div>
+          <div class="content">
+            <h3>Sep 2025 - Now </h3>
+            <p>University of Stmik Kharisma Makassar <br />
+              <em>Information System </em></p>
+          </div>
+        </div>
+        <!-- End 2nd Row -->
+        <!-- Begin 3rd Row -->
+        <div class="entry">
+          <h2>EXPERIENCE</h2>
+          <div class="content">
+            <h3>May 2022 - Now </h3>
+            <p>Makassar <br />
+              <em>Dance Art </em></p>
+            <ul class="info">
+              <li>Vestibulum eu ante massa, sed rhoncus velit.</li>
+              <li>Pellentesque at lectus in <a href="#">libero dapibus</a> cursus. Sed arcu ipsum, varius at ultricies acuro, tincidunt iaculis diam.</li>
+            </ul>
+          </div>
+          </div>
+        <!-- End 3rd Row -->
+        <!-- Begin 4th Row -->
+        <div class="entry">
+          <h2>SKILLS</h2>
+          <div class="content">
+            <h3>Software Knowledge</h3>
+            <ul class="skills">
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>InDesign</li>
+              <li>Flash</li>
+              <li>Fireworks</li>
+              <li>Dreamweaver</li>
+              <li>After Effects</li>
+              <li>Cinema 4D</li>
+              <li>Maya</li>
+            </ul>
+          </div>
+          <div class="content">
+            <h3>Languages</h3>
+            <ul class="skills">
+              <li>CSS/XHTML</li>
+              <li>PHP</li>
+              <li>JavaScript</li>
+              <li>Ruby on Rails</li>
+              <li>ActionScript</li>
+              <li>C++</li>
+            </ul>
+          </div>
+        </div>
+        <!-- End 4th Row -->
+         <!-- Begin 5th Row -->
+        <div class="entry">
+        <h2>WORKS</h2>
+        	<ul class="works">
+        		<li><a href="images/1.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/2.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/3.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/1.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/2.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/3.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/1.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        		<li><a href="images/1.jpg" rel="gallery" title="Lorem ipsum dolor sit amet."><img src="images/image.jpg" alt="" /></a></li>
+        	</ul>
+        </div>
+        <!-- Begin 5th Row -->
+      </div>
+      <div class="clear"></div>
+      <div class="paper-bottom"></div>
+    </div>
+    <!-- End Paper -->
+  </div>
+  <div class="wrapper-bottom"></div>
+</div>
+<div id="message"><a href="#top" id="top-link">Go to Top</a></div>
+<!-- End Wrapper -->
+</body>
+</html>
